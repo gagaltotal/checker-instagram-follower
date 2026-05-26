@@ -1,5 +1,5 @@
 readme_content: |
-  # Instagram Unfollower Checker
+  # Instagram Follower Unfollower Checker
 
   Alat command-line berbasis Python untuk menganalisis akun Instagram dan mendeteksi pengguna yang tidak melakukan follow back. Script ini mengambil data langsung dari API Instagram secara real-time menggunakan library instaloader, tanpa memerlukan unduhan file JSON manual.
 
@@ -39,6 +39,8 @@ readme_content: |
      ```
 
   ## Cara Penggunaan
+
+  ![Screen Capture](https://raw.githubusercontent.com/gagaltotal/checker-instagram-follower/refs/heads/main/Screenshot%20from%202026-05-26%2015-03-57.png)
 
   ### Mode Interaktif (Dasar)
   Jalankan script tanpa argumen tambahan. Anda akan diminta untuk memasukkan kredensial dan memilih metode penyimpanan.
